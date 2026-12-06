@@ -46,15 +46,15 @@ Full details are in my [resume](https://github.com/nebilra/resume/releases/lates
 <!--START_SECTION:waka-->
 
 ```txt
-From: 03 November 2026 - To: 03 December 2026
+From: 04 November 2026 - To: 04 December 2026
 
-Total Time: 187 hrs 33 mins
+Total Time: 187 hrs 40 mins
 
-TypeScript     105 hrs 16 mins       █████████████░░░░░░░░░░░░   52.53 %
-Markdown       30 hrs 24 mins        ███▓░░░░░░░░░░░░░░░░░░░░░   15.17 %
-Other          12 hrs 51 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.41 %
-SQL            9 hrs 16 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.63 %
-Bash           8 hrs 35 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.28 %
+TypeScript     104 hrs 18 mins       █████████████░░░░░░░░░░░░   52.10 %
+Markdown       31 hrs 5 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.53 %
+Other          12 hrs 31 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.26 %
+SQL            9 hrs 25 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   04.71 %
+Bash           8 hrs 38 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.32 %
 ```
 
 <!--END_SECTION:waka-->
